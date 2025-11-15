@@ -1,55 +1,61 @@
-﻿# ≡ƒÆ░ penny.ai
+﻿# penny.ai
 
 **Your intelligent shopping companion**
 
-penny.ai is available as both a **Chrome Extension** and **Web Application**! Get AI-powered shopping assistance directly in your browser or visit our web app. Built with modern React, TypeScript, and Tailwind CSS, featuring a clean, professional interface inspired by ChatGPT, Claude, and Grammarly.
+penny.ai ships as both a **Chrome Extension** and a **Web App**. Keep the assistant docked in your browser or launch the full chat experience anywhere. Built with modern React + TypeScript, Tailwind CSS, shadcn/ui, and Radix primitives, it delivers a polished interface inspired by ChatGPT, Claude, and Grammarly.
 
-## ≡ƒîÉ Two Ways to Use penny.ai
+---
 
-- **Chrome Extension**: Always available in your browser with floating widget
-- **Web App**: Access from any device at [your-domain.com](https://#) (after deployment)
+## Two Ways to Use penny.ai
 
-Both share the same beautiful UI and powerful features!
+- **Chrome Extension** – floating widget that is always within reach
+- **Web App** – deploy to Vercel/Netlify and share a link with anyone
 
-## Γ£¿ Features
+Both experiences share the exact same chat UI, AI providers, and shopping intelligence.
 
-- ≡ƒñû **AI-Powered Search**: Natural language shopping queries using OpenAI or Google Gemini
-- ≡ƒÄ» **Smart Recommendations**: Quality-focused product recommendations at the best prices
-- ≡ƒ¢í∩╕Å **Trusted Stores**: Only recommend products from stores you trust
-- ≡ƒÆ¼ **ChatGPT-Style Interface**: Clean, modern chat interface for seamless interaction
-- ≡ƒöÆ **Privacy First**: Your API key stays local, no data collection
-- ΓÜí **Lightning Fast**: Built with Vite for optimal performance
-- ≡ƒÄ¿ **Professional Design**: Premium UI using shadcn/ui components
-- ≡ƒôª **State Management**: Reactive state with Zustand
-- ≡ƒîÉ **Non-Intrusive Widget**: Floating assistant that doesn't get in your way
+---
 
-## ≡ƒÅù∩╕Å Tech Stack
+## Features
 
-- **Framework**: React 18 with TypeScript
-- **Build Tool**: Vite
-- **Styling**: Tailwind CSS with shadcn/ui components
-- **UI Components**: Radix UI primitives
+- **AI-Powered Search** – Natural-language shopping queries via OpenAI or Google Gemini
+- **Smart Recommendations** – Weighted scoring emphasizes quality + affordability
+- **Trusted Stores** – Enforce an allowlist so results only come from retailers you approve
+- **ChatGPT-Style Interface** – Threaded chat, typing indicators, responsive layout
+- **Privacy First** – API keys live locally; nothing is sent to penny.ai servers
+- **Lightning Fast** – Vite builds + Zustand state make interactions instant
+- **Professional UI** – Tailwind CSS, shadcn/ui components, Radix primitives
+- **Floating Widget** – Optional mini assistant that never gets in your way
+
+---
+
+## Tech Stack
+
+- **Framework**: React 18 + TypeScript
 - **State Management**: Zustand
-- **AI Providers**: OpenAI GPT-4 or Google Gemini
+- **Styling**: Tailwind CSS + shadcn/ui + Radix UI
+- **Build Tooling**: Vite
+- **AI Providers**: OpenAI GPT-4 / GPT-4o or Google Gemini 1.5
 - **Extension**: Chrome Manifest V3
 - **Icons**: Lucide React
 
-## ≡ƒÜÇ Quick Start
+---
 
-Choose your platform:
+## Quick Start
+
+Choose your path:
 
 ### Option A: Chrome Extension
 
 #### 1. Prerequisites
 
-You'll need an API key from either:
+You’ll need an AI provider + API key:
 
-**Option A: OpenAI (Recommended)**
+**OpenAI (Recommended)**
 1. Visit [OpenAI Platform](https://platform.openai.com/api-keys)
 2. Sign in and create a new secret key
 3. Copy your API key (starts with `sk-...`)
 
-**Option B: Google Gemini**
+**Google Gemini**
 1. Visit [Google AI Studio](https://makersuite.google.com/app/apikey)
 2. Sign in and create an API key
 3. Copy your API key (starts with `AIzaSy...`)
@@ -142,9 +148,11 @@ See `DEPLOYMENT.md` for detailed deployment instructions.
 2. Click "Try Chat" or "Get Started"
 3. Same experience as the extension!
 
-≡ƒôû **For detailed web app information, see `WEB_APP.md`**
+📖 **See `WEB_APP.md` for deeper web-app docs.**
 
-## ≡ƒÄ¿ Design Philosophy
+---
+
+## Design Philosophy
 
 penny.ai is designed to be:
 
@@ -153,7 +161,9 @@ penny.ai is designed to be:
 - **Trustworthy**: Clear, honest information without pushy sales tactics
 - **Fast and efficient**: Optimized performance for a smooth experience
 
-## ≡ƒ¢á∩╕Å Development
+---
+
+## Development
 
 ### Available Scripts
 
@@ -197,28 +207,21 @@ npm run build:all
 
 ```
 penny.ai/
-Γö£ΓöÇΓöÇ src/
-Γöé   Γö£ΓöÇΓöÇ components/         # React components
-Γöé   Γöé   Γö£ΓöÇΓöÇ ChatInput.tsx
-Γöé   Γöé   Γö£ΓöÇΓöÇ ChatMessage.tsx
-Γöé   Γöé   Γö£ΓöÇΓöÇ ProductCard.tsx
-Γöé   Γöé   Γö£ΓöÇΓöÇ Header.tsx
-Γöé   Γöé   Γö£ΓöÇΓöÇ EmptyState.tsx
-Γöé   Γöé   Γö£ΓöÇΓöÇ SetupNotice.tsx
-Γöé   Γöé   Γö£ΓöÇΓöÇ Toast.tsx
-Γöé   Γöé   ΓööΓöÇΓöÇ FloatingWidget.tsx
-Γöé   Γö£ΓöÇΓöÇ hooks/              # Custom React hooks
-Γöé   Γö£ΓöÇΓöÇ store/              # Zustand stores
-Γöé   Γö£ΓöÇΓöÇ lib/                # Core utilities
-Γöé   Γö£ΓöÇΓöÇ popup/              # Extension popup
-Γöé   Γö£ΓöÇΓöÇ options/            # Settings page
-Γöé   Γö£ΓöÇΓöÇ background/         # Service worker
-Γöé   Γö£ΓöÇΓöÇ content/            # Content scripts
-Γöé   ΓööΓöÇΓöÇ styles/             # Global styles
-Γö£ΓöÇΓöÇ icons/                  # Extension icons
-Γö£ΓöÇΓöÇ dist/                   # Build output
-Γö£ΓöÇΓöÇ scripts/                # Build scripts
-ΓööΓöÇΓöÇ manifest.json           # Extension manifest
+├── src/
+│   ├── components/         # React components
+│   ├── hooks/              # Custom React hooks
+│   ├── store/              # Zustand stores
+│   ├── lib/                # Core utilities (AI, ranking, schema, etc.)
+│   ├── popup/              # Extension popup UI
+│   ├── options/            # Extension settings page
+│   ├── background/         # Service worker
+│   ├── content/            # Content scripts (floating widget, Amazon agent)
+│   └── styles/             # Global styles
+├── icons/                  # Extension icons
+├── dist/                   # Extension build output
+├── dist-web/               # Web app build output
+├── scripts/                # Build helpers
+└── manifest.json           # Chrome manifest
 ```
 
 ### Customizing
@@ -250,7 +253,9 @@ const weights = {
 };
 ```
 
-## ≡ƒöÆ Privacy & Security
+---
+
+## Privacy & Security
 
 - API keys are stored locally in Chrome's secure storage
 - No data is sent to penny.ai servers
@@ -258,7 +263,9 @@ const weights = {
 - No tracking, no analytics, no data collection
 - Open source - audit the code yourself
 
-## ≡ƒº¬ Testing
+---
+
+## Testing
 
 ### Manual Testing
 
@@ -279,12 +286,14 @@ const weights = {
 
 ### Debugging
 
-- **Popup**: Right-click extension icon ΓåÆ Inspect popup
-- **Options Page**: Open settings ΓåÆ Press F12
-- **Background**: chrome://extensions/ ΓåÆ Service Worker ΓåÆ Inspect
-- **Content Script**: On any page ΓåÆ F12 ΓåÆ Console
+- **Popup**: Right-click extension icon → Inspect popup
+- **Options Page**: Open settings → Press F12
+- **Background**: `chrome://extensions/` → Service Worker → Inspect
+- **Content Script**: On any page → F12 → Console
 
-## ≡ƒñ¥ Contributing
+---
+
+## Contributing
 
 Contributions welcome! Ideas for enhancements:
 
@@ -296,11 +305,15 @@ Contributions welcome! Ideas for enhancements:
 - Multi-language support
 - Dark mode
 
-## ≡ƒôä License
+---
+
+## License
 
 This project is provided as-is for personal and educational use.
 
-## ≡ƒÖÅ Acknowledgments
+---
+
+## Acknowledgments
 
 - OpenAI and Google for AI capabilities
 - shadcn/ui for beautiful components
@@ -310,19 +323,19 @@ This project is provided as-is for personal and educational use.
 
 ---
 
-## ≡ƒÆí Why penny.ai?
+## Why penny.ai?
 
 penny.ai makes online shopping smarter by:
 
-Γ£à **Saving Time**: Get instant recommendations instead of browsing dozens of sites  
-Γ£à **Saving Money**: AI finds the best deals at the best prices  
-Γ£à **Building Trust**: Only trusted stores, quality-focused results  
-Γ£à **Providing Clarity**: Clear rationale for every recommendation  
-Γ£à **Respecting Privacy**: Your data stays on your device  
+- **Saving Time**: Get instant recommendations instead of browsing dozens of sites  
+- **Saving Money**: AI finds the best deals at the best prices  
+- **Building Trust**: Only trusted stores, quality-focused results  
+- **Providing Clarity**: Clear rationale for every recommendation  
+- **Respecting Privacy**: Your data stays on your device  
 
 ---
 
-## ≡ƒöº Troubleshooting
+## Troubleshooting
 
 ### Build Issues
 
@@ -356,6 +369,6 @@ npm run type-check
 
 ---
 
-**Made with Γ¥ñ∩╕Å for smarter shopping**
+**Made with ❤️ for smarter shopping**
 
 Need help? Check the browser console logs or review the [AI_PROVIDERS.md](AI_PROVIDERS.md) guide.
