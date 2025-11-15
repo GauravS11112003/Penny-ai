@@ -1,0 +1,52 @@
+{
+    "manifest_version": 3,
+    "name": "penny.ai - Smart Shopping Assistant",
+    "version": "3.0.0",
+    "description": "Your intelligent AI shopping companion. Find the best products at the right price.",
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "action": {
+        "default_popup": "popup/popup.html",
+        "default_title": "penny.ai"
+    },
+    "background": {
+        "service_worker": "background/service-worker.js",
+        "type": "module"
+    },
+    "options_page": "options/options.html",
+    "permissions": [
+        "storage",
+        "tabs",
+        "scripting",
+        "activeTab"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.amazon.com/*",
+                "*://*.amazon.co.uk/*",
+                "*://*.amazon.ca/*",
+                "*://*.amazon.de/*",
+                "*://*.amazon.fr/*",
+                "*://*.amazon.it/*",
+                "*://*.amazon.es/*",
+                "*://*.amazon.in/*",
+                "*://*.amazon.co.jp/*",
+                "*://*.amazon.com.au/*"
+            ],
+            "js": [
+                "content/content-amazon.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com https://api.openai.com https://*;"
+    }
+}
