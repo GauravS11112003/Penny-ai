@@ -40,6 +40,15 @@ Both experiences share the exact same chat UI, AI providers, and shopping intell
 
 ---
 
+## Documentation
+
+- `docs/deployment.md` – Detailed deployment steps for the extension and web app
+- `docs/development.md` – Architecture overview, workflows, and debugging tips
+- `docs/ai-providers.md` – Provider setup guides and troubleshooting
+- `docs/web-app.md` – Web experience details, UX flows, and customization notes
+
+---
+
 ## Quick Start
 
 Choose your path:
@@ -140,7 +149,7 @@ vercel --prod
 # Or deploy to Netlify, GitHub Pages, etc.
 ```
 
-See `DEPLOYMENT.md` for detailed deployment instructions.
+See `docs/deployment.md` for detailed deployment instructions.
 
 #### 4. Start Shopping on the Web!
 
@@ -148,7 +157,7 @@ See `DEPLOYMENT.md` for detailed deployment instructions.
 2. Click "Try Chat" or "Get Started"
 3. Same experience as the extension!
 
-📖 **See `WEB_APP.md` for deeper web-app docs.**
+📖 **See `docs/web-app.md` for deeper web-app docs.**
 
 ---
 
@@ -371,4 +380,4 @@ npm run type-check
 
 **Made with ❤️ for smarter shopping**
 
-Need help? Check the browser console logs or review the [AI_PROVIDERS.md](AI_PROVIDERS.md) guide.
+Need help? Check the browser console logs or review the [`docs/ai-providers.md`](docs/ai-providers.md) guide.
